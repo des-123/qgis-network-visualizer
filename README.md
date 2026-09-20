@@ -1,1 +1,1 @@
-# qgis-network-visualizer
+# isualizer
